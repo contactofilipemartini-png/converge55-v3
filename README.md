@@ -34,3 +34,21 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# CONVERGE55 OS
+
+Regra Mestre:
+
+Não construa tudo de uma vez.
+Construa o núcleo.
+Depois memória.
+Depois interface.
+Depois segurança.
+Depois inteligência.
+
+O Converge55 OS é um sistema vivo modular focado em:
+- expansão humana
+- inteligência
+- segurança defensiva
+- evolução contínua
+- arquitetura adaptativa
